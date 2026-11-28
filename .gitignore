@@ -1,0 +1,13 @@
+# Ignore all download binaries
+Downloads/
+*.zip
+*.dmg
+*.pkg
+*.exe
+*.ipsw
+*.icns
+*.plist
+*.sh
+aria2_input.txt
+download_urls.txt
+.DS_Store
